@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- Personal Menu now replaces the left pane's content with a list of links (Welcome, Help & Index, Key Map, Take Tour, About CommandOS), selectable with the arrow keys, Enter, or the mouse. Entries print "Nothing yet!" for now.
+
+### Changed
+- The Personal Menu is no longer a popup box; it takes over the whole left pane, as in TempleOS.
+
 ### Planned
 - Content for the Personal Menu
 - Content for the right pane
