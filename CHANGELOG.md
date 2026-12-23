@@ -20,6 +20,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Domain-Specific Language
 - Games
 
+## [0.5] - 2026-12-23
+
+### Added
+- Right pane with a typable `C:/Home>` command line: Backspace, Delete, Left/Right, Home/End, and command history with Up/Down.
+- Starter commands: `help`, `ver`, `time`, `dir` (placeholder files), and `clear`. Commands are case-insensitive and a trailing `;` is ignored.
+- Scrolling output with Page Up/Page Down and the mouse wheel.
+- Keyboard focus between the panes: click a pane or press `Tab`. The focused pane's version label is bright pink and the other is purple.
+- `rightpane.h/.cpp`, `commands.h/.cpp`, and `version.h` (the version now lives in one place).
+
+### Changed
+- Only the focused pane receives keys. `Ctrl+M` works from either pane and focuses the left one.
+- Clicking a pane no longer moves a text cursor; it gives that pane the keyboard.
+
 ## [0.4] - 2026-10-18
 
 ### Added
