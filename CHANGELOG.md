@@ -20,6 +20,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Domain-Specific Language
 - Games
 
+## [0.6] - 2026-12-25
+
+### Added
+- Code mode in the right pane: a small editor with line numbers, an output area, and a hint line. Open it with `Ctrl+R` or the `code` command; leave it with `Esc` (or `Ctrl+R` again).
+- Editing: typing, Enter with auto-indent, Tab (two spaces), Backspace and Delete that join lines, arrow keys, Home/End, Page Up/Page Down, click to place the cursor, and the mouse wheel to scroll the code or the output.
+- `F5` runs the code. For now each line runs as a command (blank lines and `//` comments are skipped), with commands echoed in green and errors in red.
+- The code stays in memory while CommandOS runs, so leaving and re-entering code mode keeps it.
+- `code` command, listed in `help`.
+- `F6` switches the keyboard between the panes from anywhere.
+
+### Changed
+- `Tab` switches panes everywhere except inside the code editor, where it indents.
+- `commands::run()` now returns lines tagged as normal, echo or error, and `commands::runProgram()` runs a whole program. This is where CmdC will plug in.
+- Version bumped to V0.6.
+
 ## [0.5] - 2026-12-23
 
 ### Added
